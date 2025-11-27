@@ -1,0 +1,151 @@
+.page {
+  min-height: 100vh;
+  background: var(--background);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  border-bottom: 1px solid var(--border);
+  background: var(--background);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header h1 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.backButton {
+  font-size: 24px;
+  color: var(--primary);
+  text-decoration: none;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.backButton:active {
+  background: var(--gray-100);
+}
+
+.editButton {
+  color: var(--primary);
+  font-size: 16px;
+  font-weight: 500;
+  background: none;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.editButton:active {
+  background: var(--gray-100);
+}
+
+.main {
+  padding: 20px;
+}
+
+.profileSection {
+  text-align: center;
+  padding: 30px 0;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 30px;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+}
+
+.avatarText {
+  color: white;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.userName {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 8px;
+}
+
+.userEmail {
+  color: var(--gray-600);
+  font-size: 16px;
+}
+
+.infoSection {
+  margin-bottom: 30px;
+}
+
+.infoItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.infoItem:last-child {
+  border-bottom: none;
+}
+
+.infoLabel {
+  font-size: 16px;
+  color: var(--gray-600);
+}
+
+.infoValue {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--foreground);
+}
+
+.actionSection {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.actionButton {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  background: var(--gray-100);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--foreground);
+  font-size: 16px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  width: 100%;
+  text-align: left;
+}
+
+.actionButton:active {
+  background: var(--gray-200);
+}
+
+.actionIcon {
+  margin-right: 12px;
+  font-size: 18px;
+}

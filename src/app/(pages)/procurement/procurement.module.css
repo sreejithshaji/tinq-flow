@@ -1,0 +1,252 @@
+.page {
+  min-height: 100vh;
+  background: var(--background);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  border-bottom: 1px solid var(--border);
+  background: var(--background);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header h1 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.backButton,
+.addButton {
+  font-size: 24px;
+  color: var(--primary);
+  text-decoration: none;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: none;
+  border: none;
+  transition: background-color 0.2s;
+  font-weight: 300;
+}
+
+.backButton:active,
+.addButton:active {
+  background: var(--gray-100);
+}
+
+.main {
+  padding: 0;
+}
+
+.tabs {
+  display: flex;
+  background: var(--background);
+  border-bottom: 1px solid var(--border);
+}
+
+.tab {
+  flex: 1;
+  padding: 16px;
+  background: none;
+  border: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--gray-600);
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s;
+}
+
+.tab.active {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+}
+
+.tab:active {
+  background: var(--gray-100);
+}
+
+.ordersSection,
+.suppliersSection {
+  padding: 20px;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.summaryCard {
+  background: var(--gray-100);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid var(--border);
+}
+
+.summaryNumber {
+  display: block;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 4px;
+}
+
+.summaryLabel {
+  font-size: 12px;
+  color: var(--gray-600);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.ordersList,
+.suppliersList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.orderItem,
+.supplierItem {
+  background: var(--gray-100);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  padding: 16px;
+  transition: all 0.2s;
+}
+
+.orderItem:active,
+.supplierItem:active {
+  background: var(--gray-200);
+}
+
+.orderHeader,
+.supplierHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.orderInfo,
+.supplierInfo {
+  flex: 1;
+}
+
+.orderNumber,
+.supplierName {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 0 0 4px 0;
+}
+
+.supplier,
+.supplierCategory {
+  font-size: 14px;
+  color: var(--gray-600);
+  margin: 0;
+}
+
+.statusBadge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 10px;
+  font-weight: 600;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.stars {
+  color: #ffc107;
+  font-size: 14px;
+}
+
+.ratingValue {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.orderDetails {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.orderMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.items {
+  font-size: 14px;
+  color: var(--gray-600);
+}
+
+.total {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.dates {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.orderDate,
+.deliveryDate {
+  font-size: 12px;
+  color: var(--gray-600);
+}
+
+.supplierMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.orderCount,
+.lastOrder {
+  font-size: 12px;
+  color: var(--gray-600);
+}
+
+.contactButton {
+  width: 100%;
+  padding: 10px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.contactButton:active {
+  background: var(--primary-light);
+  transform: scale(0.98);
+}

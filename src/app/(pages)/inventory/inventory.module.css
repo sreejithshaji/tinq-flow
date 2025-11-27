@@ -1,0 +1,224 @@
+.page {
+  min-height: 100vh;
+  background: var(--background);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  border-bottom: 1px solid var(--border);
+  background: var(--background);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header h1 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.backButton,
+.searchButton {
+  font-size: 24px;
+  color: var(--primary);
+  text-decoration: none;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: none;
+  border: none;
+  transition: background-color 0.2s;
+}
+
+.backButton:active,
+.searchButton:active {
+  background: var(--gray-100);
+}
+
+.main {
+  padding: 20px;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.summaryCard {
+  background: var(--gray-100);
+  padding: 16px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid var(--border);
+}
+
+.summaryNumber {
+  display: block;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 4px;
+}
+
+.summaryLabel {
+  font-size: 11px;
+  color: var(--gray-600);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.filterButton {
+  padding: 8px 16px;
+  border: 1px solid var(--border);
+  background: var(--gray-100);
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--foreground);
+  white-space: nowrap;
+  transition: all 0.2s;
+}
+
+.filterButton.active {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.filterButton:active {
+  transform: scale(0.98);
+}
+
+.inventoryList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.inventoryItem {
+  background: var(--gray-100);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  padding: 16px;
+  transition: all 0.2s;
+}
+
+.inventoryItem:active {
+  background: var(--gray-200);
+}
+
+.itemHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.itemInfo {
+  flex: 1;
+}
+
+.itemName {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 0 0 4px 0;
+}
+
+.itemSku {
+  font-size: 12px;
+  color: var(--gray-600);
+  margin: 0;
+  font-family: monospace;
+}
+
+.statusBadge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 10px;
+  font-weight: 600;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.itemDetails {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.stockInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stockCurrent {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.stockMin {
+  font-size: 12px;
+  color: var(--gray-600);
+}
+
+.itemMeta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.category {
+  font-size: 12px;
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.lastUpdated {
+  font-size: 11px;
+  color: var(--gray-600);
+}
+
+.itemActions {
+  display: flex;
+  gap: 8px;
+}
+
+.actionButton {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  background: var(--background);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--foreground);
+  transition: all 0.2s;
+}
+
+.actionButton:active {
+  background: var(--gray-100);
+  transform: scale(0.98);
+}
